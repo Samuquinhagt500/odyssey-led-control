@@ -1,0 +1,32 @@
+# Saidas de compilacao
+dist/
+build/
+release/
+bin/
+obj/
+*.exe
+*.pdb
+*.zip
+
+# Visual Studio / MSBuild
+.vs/
+*.user
+*.suo
+*.userprefs
+*.cache
+
+# JetBrains Rider / VS Code
+.idea/
+.vscode/
+
+# Ferramentas auxiliares
+_ref/
+_preview/
+_probe/
+
+# Temporarios e sistema
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
